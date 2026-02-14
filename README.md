@@ -1,6 +1,6 @@
 # Privacy Policy — WeIP Messenger Lite
 
-**Last updated:** [Insert Date]
+**Last updated: 14 February 2026
 
 WeIP Messenger Lite (“the App”) is a local network messaging and file sharing application. It does not store or transmit personal data to external servers.
 
